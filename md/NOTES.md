@@ -576,3 +576,4 @@
   $1D RECOLLECTION (game over), $1E DOWN FALL (MD's ENDING; to confirm by ear), $21 AGAIN (continue), $1B MISS last.
   On MD Brave Man is its own track (the arcade player plays $1C+$01 together as BRAVE MAN~FAR AWAY).
 - mdsim: all 11 names drawn; A on each queues stop + its id; play-all moves BRAVE MAN -> FAR AWAY after 1023 frames.
+- 2026-12-05: playtester: ship the names (and the game-digit countdown). Default build = DAE66189.

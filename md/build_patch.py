@@ -222,7 +222,7 @@ MU_TRACKS = [(0x01, 'STAGE 1', 1 + 2 * 2432), (0x02, 'STAGE 2', 1 + 2 * 3008), (
              (0x04, 'STAGE 4', 10 + 2 * 2592), (0x03, 'STAGE 5', 4 + 2 * 2816), (0x06, 'BOSS', 129 + 2 * 1792),
              (0x1B, 'MISS', 266 + 90), (0x1D, 'GAME OVER', 136 + 90), (0x21, 'CONTINUE', 1269 + 90),
              (0x1E, 'ENDING', 1665 + 2 * 1664), (0x1C, 'LAUNCH', 768 + 90)]
-MU_NAMES = opt('MU_NAMES', False)      # trial: official names (Toaplan Game Music Scene One / PC Engine pack) in album order,
+MU_NAMES = opt('MU_NAMES', True)       # approved 2026-12-05: official names (Toaplan Game Music Scene One / PC Engine pack) in album order,
 if MU_NAMES:                           # as on the arcade version; MISS (no official name) last
     _mu = {t[0]: t for t in MU_TRACKS}
     MU_TRACKS = [(i, n, _mu[i][2]) for i, n in ((0x1C, 'BRAVE MAN'), (0x01, 'FAR AWAY'), (0x02, 'SALLY'), (0x05, 'HOPE'),
@@ -1279,7 +1279,7 @@ PM_FONT = {'A': 58920, 'C': 59912, 'E': 58888, 'G': 60040, 'H': 60072, 'I': 6010
            'O': 60296, 'P': 60328, 'R': 60392, 'S': 58952, 'T': 60456, 'U': 60488, 'Z': 60648}
 PM_FONT.update({'5': 0xE428, '0': 0xE388, '6': 0xE448, '(': 0xE6A8, ')': 0xE6C8})
 PM_DIGIT = {'1': 58280, '2': 58312}
-PM_DIGIT_NATIVE = opt('PM_DIGIT_NATIVE', False)   # trial: resume countdown in the game's own 8x8 digits (as the score / continue screen), not doubled
+PM_DIGIT_NATIVE = opt('PM_DIGIT_NATIVE', True)    # approved 2026-12-05: resume countdown in the game's own 8x8 digits (as the score / continue screen), not doubled
 PM_OUTLINE = opt('PM_OUTLINE', True)    # pause text: keep a 1-px black edge (else white strokes only)
 def see_through(tile):
     """Font tile (32 bytes, black = colour 5 fills the background) -> colour 0 (transparent) where it is not
