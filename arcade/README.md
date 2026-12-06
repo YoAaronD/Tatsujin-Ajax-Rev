@@ -1,7 +1,7 @@
 # Tatsujin Ajax Rev. — arcade (MiSTer)
 
 The arcade *Tatsujin* (Toaplan, 1988; MAME set `truxton`) with the Ajax Rev. ruleset from the Mega
-Drive version. In playtesting.
+Drive version. Release v1.0.
 
 - Runs on MiSTer with a forked Toaplan V1 core: Truxton's program window is widened from 256 KB to
   512 KB (`mister/core_truxton_512k.diff`, one line), and the new code lives above the original ROM.
