@@ -7,7 +7,7 @@ Drive version. Release v1.0.
   512 KB (`mister/core_truxton_512k.diff`, one line), and the new code lives above the original ROM.
 - Delivered as a `.mra` that loads your own `truxton.zip` and patches the program in memory: no ROM
   files are distributed.
-- Controls (AJAX REV. rules): A focus shot, B bomb, C rapid shot.
+- Controls (AJAX REV. rules): button 1 focus shot, button 2 bomb, button 3 rapid shot.
 
 ## Playing it on MiSTer
 
@@ -41,13 +41,13 @@ original board.
 
 | Button | Action |
 |---|---|
-| A | Focus shot (slow, fixed movement speed) |
-| B | Bomb / back in menus |
-| C | Rapid shot (full speed) |
+| Button 1 | Focus shot (slow, fixed movement speed) |
+| Button 2 | Bomb / back in menus |
+| Button 3 | Rapid shot (full speed) |
 | Start | Menu (after inserting a credit) / pause in play |
-| A+B+C+Start (hold 2 s) | Restart (Training only) |
+| Buttons 1+2+3+Start (hold 2 s) | Restart (Training only) |
 
-In the menus A or Start confirms, B goes back. **OPTIONS → RULES: ORIGINAL** turns every Ajax Rev. change
+In the menus button 1 (or Start) confirms, button 2 goes back. **OPTIONS → RULES: ORIGINAL** turns every Ajax Rev. change
 off (and uses the original score table).
 
 ## Playing it in MAME

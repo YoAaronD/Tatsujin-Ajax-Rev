@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# release/README.txt (the package README, playtester-edited) is kept in git, not generated.
 # Build the release .mra (MiSTer) and the MAME script files into arcade/release/ (commit it only for a playtester-approved build).
 #   scripts/release.sh path/to/truxton.zip
 set -euo pipefail
