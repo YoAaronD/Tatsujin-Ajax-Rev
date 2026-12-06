@@ -34,15 +34,15 @@ Set **RULES: ORIGINAL** in Options to turn every Ajax Rev. gameplay change off a
 
 | Button | Action |
 |---|---|
-| A | Focus shot (slow, precise movement) |
-| B | Bomb |
-| C | Rapid shot (full speed movement) |
+| A/III | Focus shot (slow, precise movement) |
+| B/II | Bomb |
+| C/I | Rapid shot (full speed movement) |
 | Start | Pause menu |
 | A+B+C+Start (hold 2s) | Restart (Training only) |
 
 ### Shooting
-- A = focus shot: auto fire at rapid's rate, but the ship moves at a fixed slow speed regardless of your speed setting. Not unlike DDP or Mushi or scores of other modernish STGs.
-- C = rapid shot: auto fire at full movement speed.
+- A/III = focus shot: auto fire at rapid's rate, but the ship moves at a fixed slow speed regardless of your speed setting. Not unlike DDP or Mushi or scores of other modernish STGs.
+- C/I = rapid shot: auto fire at full movement speed.
 - Weapon damage bonuses? Play to find out what works.
 - Bombs are slightly more destructive than normal.
 
@@ -52,7 +52,8 @@ Set **RULES: ORIGINAL** in Options to turn every Ajax Rev. gameplay change off a
 - Try to worry slightly less about enemies coming up from the bottom of the screen. 
 
 ### Hitbox
-- 14 px disc
+- 14 px disc (MD and Arcade)
+- 10 px disc (PC Engine)
 - Marker: a glowing core in your weapon's color which narrows as the ship banks. **HITBOX: HIDE** turns the marker off.
 
 ### Menus and modes
@@ -60,9 +61,9 @@ Set **RULES: ORIGINAL** in Options to turn every Ajax Rev. gameplay change off a
 - Options: RULES (AJAX REV. / ORIGINAL), HITBOX, SHIP SPEED, MUSIC TEMPO.
 - Training: choose stage, checkpoint or boss, weapon, power and rules.
 - Pause menu: resume with a countdown, music tempo, restart stage, back to title. Nothing can hit you while paused.
-- HUD shows ROUND / STAGE / RANK, so you can see the game's hidden difficulty climb (01-24).
+- HUD shows ROUND / STAGE / RANK, so you can see the game's hidden difficulty climb (01-24). (MD and Arcade)
 - Music player with every track named, single or all.
-- Music tempo: 50 Hz or 60 Hz.
+- Music tempo: 50 Hz or 60 Hz. (MD only)
 
 </details>
 
