@@ -15,7 +15,7 @@ You need three files:
 
 | File | Where it goes | Where to get it |
 |---|---|---|
-| `Tatsujin Ajax Rev.mra` | `_Arcade/` | this folder: `release/` |
+| `Tatsujin Ajax Rev.mra` | `_Arcade/` | the [arcade v1.0 release](https://gh.ali360.cloudns.ch/YoAaronD/Tatsujin-Ajax-Rev/releases/tag/arcade-v1.0) (`Tatsujin_Ajax_Rev_Arcade.zip`, with the core and the MAME plugin), or `release/` here |
 | `ajaxrev_YYYYMMDD.rbf` (the core) | `_Arcade/cores/` | [Toaplan1-AjaxRev_MiSTer](https://gh.ali360.cloudns.ch/YoAaronD/Toaplan1-AjaxRev_MiSTer) `releases/` |
 | `truxton.zip` (MAME set, not included) | `games/mame/` (or wherever your other arcade zips are) | your own dump |
 

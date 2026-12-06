@@ -68,6 +68,11 @@ PC Engine Exclusive Features:
 
 ## Changelog
 
+**Arcade v1.0** (2026-12-06): first arcade release, for MiSTer and MAME / RetroArch.
+- Everything from the Mega Drive version except the 50 Hz music option (the arcade board plays the music at the right speed).
+- A separate AJAX REV. score table, so arrange scores can't be mixed up with the original's.
+- MiSTer: runs on a fork of the Toaplan V1 core with room for the larger program. MAME / RetroArch: a plugin that patches your untouched `truxton.zip` as it starts.
+
 **PC Engine v1.0** (2026-12-06): first PC Engine release.
 - Everything from the Mega Drive version except the live rank display (rank is fixed per stage on PC Engine) and the 50 Hz music option (the music already plays at the right speed).
 - Reworked audio mix: explosions turned down slightly and weapon sounds mostly silenced, so the music comes through.
