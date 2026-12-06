@@ -7,12 +7,23 @@ Tatsujin's `md/build_patch.py`, `md/NOTES.md` and `md/tools/` are the working re
 ## The repo and the other instances
 - Repo **YoAaronD/Tatsujin-Ajax-Rev** (push URL `https://github.com/YoAaronD/tatsujin-ajax-rev`). One folder
   per platform: `md/` (Mega Drive, released), `arcade/` (MiSTer, in progress), `pce/` (PC Engine, next).
-  `docs/` at the root is the GitHub Pages patcher (MD only so far).
+  `docs/` at the root is the GitHub Pages patcher: `index.html` (MD) and `pce.html` (PC Engine).
 - Several Claude instances work in the repo at once, one per platform. Stay inside your own folder.
   `RULESET.md` at the root is the shared design: one column per platform; update only your own column, in
   the same commit as the build that decides it. README, PLAYBOOK and any other root file: ask the playtester
   first. Always `git pull --rebase` before committing.
 - Release name: **Tatsujin Ajax Rev.** (that exact styling); the ruleset shows as **AJAX REV.** in menus.
+
+## Releases: one track per platform (playtester's pick, 2026-12-05)
+- Each platform has its own tag prefix and its own version numbers: `md-vX.Y`, `pce-vX.Y`, `arcade-vX.Y`.
+  Versions move independently; RULESET.md shows which features each platform has.
+- Title: `Tatsujin Ajax Rev. vX.Y (Mega Drive)` / `(PC Engine)` / `(Arcade)`. Attach only that platform's
+  files (MD: `tatsujin_ajax_rev.ips`; PCE: its patch; arcade: the MRA + MAME files).
+- Body: input CRC32 -> output CRC32, how to patch/install, what's new, "No ROM included".
+- Claude sessions cannot create GitHub releases: draft the tag, title and body; the playtester publishes.
+- GitHub shows only one "Latest" release for the whole repo, so the README's downloads table (the playtester
+  maintains it) is the front door: one row per platform, linking to that platform's newest release.
+- Patcher URLs stay stable: MD at the site root (`docs/index.html`, linked from md-v1.0), PCE at `/pce.html`.
 
 ## How the playtester works
 - Every build goes to his test folder on the PC (MD: `C:\Games\MD\Tatsujin Redux Test`): the release as
