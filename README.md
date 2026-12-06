@@ -78,7 +78,7 @@ PC Engine Exclusive Features:
 ## Changelog
 
 **Arcade v1.0** (2026-12-06): first arcade release, for MiSTer and MAME / RetroArch.
-- A separate AJAX REV. score table, so arrange scores can't be mixed up with the original's.
+- A separate Ajax Rev. score table, so arrange scores can't be mixed up with the original's.
 - MiSTer: runs on a fork of the Toaplan V1 core with room for the larger program. MAME / RetroArch: a plugin that patches your untouched `truxton.zip` as it starts.
 
 **PC Engine v1.0** (2026-12-06): first PC Engine release.
