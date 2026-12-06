@@ -1,3 +1,5 @@
+Tatsujin Ajax Rev.
+
 ![Tatsujin Ajax Rev. title screens: Mega Drive, Arcade (MiSTer), PC Engine](docs/tatsujin_ajax_rev_titles.png)
 
 ## Project Introduction
