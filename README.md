@@ -69,7 +69,20 @@ Set **RULES: ORIGINAL** in Options to turn every Ajax Rev. gameplay change off a
 
 ## Changelog
 
-**v1.0** (2026-12-01): first release.
+**PC Engine v1.0** (2026-12-06): first PC Engine release.
+- Everything from the Mega Drive version except the live rank display (rank is fixed per stage on PC Engine) and the 50 Hz music option (the music already plays at the right speed).
+- Reworked audio mix: explosions turned down slightly and weapon sounds mostly silenced, so the music comes through.
+- On MiSTer, turn on the core's 6-button pad to enable button III.
+
+**Mega Drive v1.1** (2026-12-06)
+- Focus over rapid: holding A focuses even while C is held, as in modern shooters.
+- Sega-standard menus: A, C or Start confirm and B goes back, from the title menu to the difficulty screen. In the pause menu, B resumes without firing a bomb.
+- Training: new SPEED setting ("-" under ORIGINAL rules), and B backs out.
+- Music player: official track names. Picking a track while another plays switches cleanly; changing MODE or TEMPO never restarts the track; switching ONE to ALL moves on when the current track ends.
+- Start sound: the power-up sound plays as you pick your difficulty and start a game.
+- The resume countdown uses the game's own digits.
+
+**Mega Drive v1.0** (2026-12-01): first release.
 
 ## Credits
 
