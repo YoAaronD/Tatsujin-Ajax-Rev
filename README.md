@@ -2,6 +2,14 @@
 
 ![Tatsujin Ajax Rev. title screens: Mega Drive, Arcade (MiSTer), PC Engine](docs/tatsujin_ajax_rev_titles.png)
 
+## Patch it in your browser
+
+- **Mega Drive / Genesis:** https://yoaarond.github.io/Tatsujin-Ajax-Rev/
+- **PC Engine:** https://yoaarond.github.io/Tatsujin-Ajax-Rev/pce.html
+- **Arcade (MiSTer / MAME):** see the [releases](https://gh.ali360.cloudns.ch/YoAaronD/Tatsujin-Ajax-Rev/releases)
+
+Bring your own ROM: nothing is uploaded, and no ROM is included.
+
 ## Project Introduction
 
 *Tatsujin* (*Truxton* in the West) is a landmark 1988 vertical shooting game from legendary STG house Toaplan.
