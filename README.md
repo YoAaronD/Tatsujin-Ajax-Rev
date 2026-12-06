@@ -86,7 +86,10 @@ Set **RULES: ORIGINAL** in Options to turn every Ajax Rev. gameplay change off a
 
 ## Credits
 
-- Original game: Toaplan, 1988. Mega Drive version: Sega, 1989.
+- Original game: *Tatsujin* / *Truxton*, Toaplan, 1988 (arcade, published by Taito). Music by Masahiro Yuge.
+- Mega Drive version: Toaplan, published by Sega, 1989.
+- PC Engine version: Sting, published by Taito, 1992.
+- Arcade version: runs on a fork of the Toaplan V1 MiSTer core by Erin Olafson, with atrac17 and blackwine ([va7deo/zerowing](https://gh.ali360.cloudns.ch/va7deo/zerowing)), and on MAME.
 - kyledlester for beta testing, all the shmup labbing, and support :flex emoji:
 - Andy at Mercy for the Tatsujin inspired work
 
