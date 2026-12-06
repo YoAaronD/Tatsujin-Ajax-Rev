@@ -1,3 +1,5 @@
+![Tatsujin Ajax Rev. title screens: Mega Drive, Arcade (MiSTer), PC Engine](docs/tatsujin_ajax_rev_titles.png)
+
 ## Project Introduction
 
 *Tatsujin* (*Truxton* in the West) is a landmark 1988 vertical shooting game from legendary STG house Toaplan.
