@@ -548,7 +548,7 @@
   Training starts too (still not under ORIGINAL rules). mdsim audio: Ajax Training start plays the sound through
   1.3 s, stage music at 1.4 s (was 0.6 s); ORIGINAL Training start and normal games identical to the default build.
 - 2026-12-04: playtester approved the Training start sound ("everything is good"). Default build = A75D7145.
-- README.md belongs to the playtester (2026-12-04): keep the patched-ROM CRC current, nothing else (no narrative, features, AI note); mention other needed changes instead.
+- README.md (root) and md/README.md belong to the playtester (2026-12-04): keep the patched-ROM CRC current (now in md/README.md), nothing else; mention other needed changes instead.
 
 ## Round hitbox while banking (trial `tatsujin ajax rev (round hitbox).bin`, BANK_OVAL=7.0,7.0, A813B345)
 - Playtester (2026-12-04): the narrowing hitbox feels unnecessary. BANK_OVAL=7.0,7.0 keeps the 14 px disc and the
