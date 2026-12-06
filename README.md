@@ -97,7 +97,7 @@ PC Engine Exclusive Features:
 
 ## Credits
 
-- Original game: *Tatsujin* / *Truxton*, Toaplan, 1988 (arcade, published by Taito). Music by Masahiro Yuge.
+- Original game: *Tatsujin* / *Truxton*, Toaplan, 1988 (arcade, published by Taito). Main programmer, Masahiro Yuge. Music, Masahiro Yuge. 
 - Mega Drive version: Toaplan, published by Sega, 1989.
 - PC Engine version: Sting, published by Taito, 1992.
 - Arcade version: runs on a fork of the Toaplan V1 MiSTer core by Erin Olafson, with atrac17 and blackwine ([va7deo/zerowing](https://gh.ali360.cloudns.ch/va7deo/zerowing)), and on MAME.
