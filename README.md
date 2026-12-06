@@ -8,7 +8,7 @@
 
 The conventions are familiar for shooting games of the era: Your ship starts out positively crawling. Power-ups slowly trickle in and your ship becomes faster and gradually more powerful. When you die, it's all gone. This disheartening feeling of starting from zero late in the game is very, very real. Your hitbox is massive (you can take a death if a bullet goes too near the front of your wings in the arcade version, for example) and of course invisible. The only way to practice certain segments of the game is to get there and grind it out the old fashioned way. It's the toughest love there is in STGs. It's got a ton of charm, but it's a hard game to love today. If you didn't grow up on it, that ship may have already sailed. Until now... 
 
-Tatsujin Ajax Rev. keeps everything there is to love about Tatsujin - the visuals, stages, enemies, bosses, and incredible music - but mixes in some modern shooting game conventions to make it just a touch more accessible. All while keeping an eye on maintaining a substantial challenge. The following features were implemented with these objectives in mind:
+**Tatsujin Ajax Rev.** keeps everything there is to love about Tatsujin - the visuals, stages, enemies, bosses, and incredible music - but mixes in some modern shooting game conventions to make it just a touch more accessible. All while keeping an eye on maintaining a substantial challenge. The following features were implemented with these objectives in mind:
 
 - **Focus and rapid shot:** Hold A/I for a more powerful(?) shot that slows the ship for threading bullets, or C/III for full movement speed rapid fire. 
 - **Pick your speed:** Choose one of the original five ship speeds in Options. 
