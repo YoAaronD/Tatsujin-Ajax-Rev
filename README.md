@@ -90,6 +90,7 @@ Set **RULES: ORIGINAL** in Options to turn every Ajax Rev. gameplay change off a
 - Mega Drive version: Toaplan, published by Sega, 1989.
 - PC Engine version: Sting, published by Taito, 1992.
 - Arcade version: runs on a fork of the Toaplan V1 MiSTer core by Erin Olafson, with atrac17 and blackwine ([va7deo/zerowing](https://gh.ali360.cloudns.ch/va7deo/zerowing)), and on MAME.
+- Testing tools: [MAME](https://www.mamedev.org) by the MAME team, and [SDL](https://www.libsdl.org) to build it.
 - kyledlester for beta testing, all the shmup labbing, and support :flex emoji:
 - Andy at Mercy for the Tatsujin inspired work
 
@@ -127,4 +128,12 @@ The Mega Drive version lives in `md/`, the PC Engine version in `pce/`, the arca
 - `arcade/patches/mame_truxton_ajaxrev.diff`: the MAME driver used for testing (a `tatsujinar` set with the 512 KB program).
 - `arcade/scripts/mame.sh` + `arcade/tools/mame/run.lua`: headless MAME runs with scripted inputs, RAM logs and snapshots.
 
-Some tools carried over from [Toki-Going-Ape-Spit-Redux](https://github.com/YoAaronD/Toki-Going-Ape-Spit-Redux).
+### Outside tools and code
+
+- [Toki-Going-Ape-Spit-Redux](https://github.com/YoAaronD/Toki-Going-Ape-Spit-Redux): `md/tools/dis68k.py`, `gg.py`, `render_frames.py`, and the browser patcher (`md/tools/make_patcher.py` + `patcher_template.html`, which the PC Engine patcher also builds from) carried over from it; `md/tools/toki_build_patch_reference.py` is its patch builder, kept for reference.
+- [MAME](https://gh.ali360.cloudns.ch/mamedev/mame) (GPL-2.0+): arcade testing. `arcade/scripts/build_mame.sh` clones it and applies `arcade/patches/mame_truxton_ajaxrev.diff`.
+- [SDL2](https://gh.ali360.cloudns.ch/libsdl-org/SDL) and [SDL2_ttf](https://gh.ali360.cloudns.ch/libsdl-org/SDL_ttf) (zlib licence): built from source by `build_mame.sh` for MAME.
+- [va7deo/zerowing](https://gh.ali360.cloudns.ch/va7deo/zerowing) (GPLv2): the Toaplan V1 MiSTer core that [Toaplan1-AjaxRev_MiSTer](https://gh.ali360.cloudns.ch/YoAaronD/Toaplan1-AjaxRev_MiSTer) forks; `arcade/mister/template.mra` is based on its Truxton `.mra`.
+- Python 3 with [Pillow](https://python-pillow.org) (art and screenshots), gcc (builds mdsim and pcesim), and ffmpeg (optional, mdsim video clips).
+
+The simulators (`md/tools/mdsim`, `pce/tools/pcesim`) and the HuC6280 tools (`pce/tools/asm6280.py`, `dis6280.py`) were written for this project and contain no outside code.
