@@ -33,17 +33,18 @@ PC Engine Exclusive Features:
 
 | Button | Action |
 |---|---|
-| A/III | Focus shot (slow, precise movement) |
-| B/II | Bomb |
-| C/I | Rapid shot (full speed movement) |
+| 1/A/III | Focus shot (slow, precise movement) |
+| 2/B/II | Bomb |
+| 3/C/I | Rapid shot (full speed movement) |
 | Start | Pause menu |
-| A+B+C+Start (hold 2s) | Restart (Training only) |
+
+**All action buttons (1+2+3 arcade/A+B+C MD/III+II+I PCE) + Start for 2s to restart (Training mode only)**
 
 ### Shooting
-- A/III = focus shot: auto fire at rapid's rate, but the ship moves at a fixed slow speed regardless of your speed setting. Not unlike DDP or Mushi or scores of other modernish STGs.
-- C/I = rapid shot: auto fire at full movement speed.
-- Weapon damage bonuses? Play to find out what works.
-- Bombs are slightly more destructive than normal.
+- 1/A/III = Focus shot: auto fire at rapid's rate, but the ship moves at a fixed slow speed regardless of your speed setting. Not unlike DDP or Mushi or scores of other modernish STGs.
+- 2/B/II = Bomb: Slightly more destructive than normal in all versions. 
+- 3/C/I = Rapid shot: auto fire at full movement speed.
+- Weapon damage bonuses? Some weapons are stronger when focused, others in full movement speed rapid. Keep experimenting to find out what works. 
 
 ### Ship and power-ups
 - **SHIP SPEED** in Options: levels 1-5 (the original's five speeds, default 3). Speed chips become 5000-point items.
