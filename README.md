@@ -10,14 +10,14 @@ The conventions are familiar for shooting games of the era: Your ship starts out
 
 Tatsujin Ajax Rev. keeps everything there is to love about Tatsujin - the visuals, stages, enemies, bosses, and incredible music - but mixes in some modern shooting game conventions to make it just a touch more accessible. All while keeping an eye on maintaining a substantial challenge. The following features were implemented with these objectives in mind:
 
-- **Focus and rapid shot:** Hold A for a more powerful(?) shot that slows the ship for threading bullets, or C for full movement speed rapid fire. 
+- **Focus and rapid shot:** Hold A/I for a more powerful(?) shot that slows the ship for threading bullets, or C/III for full movement speed rapid fire. 
 - **Pick your speed:** Choose one of the original five ship speeds in Options. 
 - **Faster power-ups:** 3 P chips per level instead of 5. Every chip carrier drops something useful.
-- **A hitbox you can see:** ~60% smaller hitbox (depending on version) with a visual marker in your weapon's color.
-- **Training mode:** Start at any stage, checkpoint or boss with any weapon and power level. Hold A+B+C+Start to restart instantly. Of course useful for practicing the original game as well.
+- **A hitbox you can see:** Modernized hitbox with visual marker in your weapon's color.
+- **Training mode:** Start at any stage, checkpoint or boss with any weapon and power level. Useful for practicing the original game as well.
 - **Music player:** Listen to single tracks, or the soundtrack the whole way through. 
 - **Pause menu:** Access options in game.
-- **Real time rank display**
+- **Real time rank display:** Observe where the game ramps up in difficulty. MD and Arcade only. PC Engine sets rank statically per level. 
 - **A handful of other gameplay tweaks and balances** 
 
 Mega Drive Exclusive Features:
