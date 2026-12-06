@@ -99,16 +99,32 @@ Many, many hours were spent on planning, sprite work, research, play testing, an
 
 ## Building from source
 
-The Mega Drive version lives in `md/`, the arcade version in `arcade/`, the PC Engine version in `pce/`. The shared design is `RULESET.md`; the browser patcher is `docs/`.
+The Mega Drive version lives in `md/`, the PC Engine version in `pce/`, the arcade version in `arcade/`. The shared design is `RULESET.md`; the browser patchers are in `docs/`. Each build script keeps its settings at the top, every hook lists the original bytes it expects, and each folder has a `NOTES.md` with the reverse-engineering notes.
+
+### Mega Drive
 
 `python3 md/build_patch.py "Truxton (World).md" out.bin md/patch/tatsujin_ajax_rev.ips` builds the ROM and the IPS.
-Every setting sits at the top of `md/build_patch.py`, and every hook lists the original bytes it expects.
-`md/NOTES.md` has the reverse-engineering notes.
 
 - `md/tools/make_patcher.py` + `md/tools/patcher_template.html`: build `docs/index.html`, the in-browser patcher (`python3 md/tools/make_patcher.py "Truxton (World).md"`). It checks the input CRC, applies the embedded IPS, grows the ROM to 1 MB and verifies the output CRC; .zip input works.
 - `md/tools/dis68k.py`: 68000 linear-sweep disassembler (`python3 md/tools/dis68k.py rom start end`)
 - `md/tools/gg.py`: Genesis Game Genie decoder
 - `md/tools/render_frames.py`: sprite renderer
 - `md/tools/mdsim`: the Mega Drive simulator used for testing
+
+### PC Engine
+
+`python3 pce/build_patch.py "Tatsujin (Japan) (En).pce" out.pce pce/patch/tatsujin_ajax_rev.ips` builds the ROM and the IPS.
+
+- `pce/tools/make_patcher.py`: builds `docs/pce.html`, the PC Engine patcher, from the MD patcher's template (`python3 pce/tools/make_patcher.py "Tatsujin (Japan) (En).pce"`).
+- `pce/tools/asm6280.py` / `pce/tools/dis6280.py`: HuC6280 assembler helpers and disassembler (`--cov` uses pcesim coverage for a whole-ROM listing)
+- `pce/tools/pcesim`: headless PC Engine simulator (C core + Python driver) used for testing
+
+### Arcade
+
+`python3 arcade/build_patch.py truxton.zip outdir` builds the patched program and sprite chips, the MiSTer `.mra` and the MAME plugin (`outdir/mame/ajaxrev`). `arcade/scripts/release.sh truxton.zip` writes the release files to `arcade/release/`.
+
+- MiSTer core: [Toaplan1-AjaxRev_MiSTer](https://gh.ali360.cloudns.ch/YoAaronD/Toaplan1-AjaxRev_MiSTer), the Toaplan V1 core with a 512 KB program window (`arcade/mister/core_truxton_512k.diff`).
+- `arcade/patches/mame_truxton_ajaxrev.diff`: the MAME driver used for testing (a `tatsujinar` set with the 512 KB program).
+- `arcade/scripts/mame.sh` + `arcade/tools/mame/run.lua`: headless MAME runs with scripted inputs, RAM logs and snapshots.
 
 Some tools carried over from [Toki-Going-Ape-Spit-Redux](https://github.com/YoAaronD/Toki-Going-Ape-Spit-Redux).
