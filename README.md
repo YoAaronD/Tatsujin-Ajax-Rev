@@ -17,7 +17,8 @@ Tatsujin Ajax Rev. keeps everything there is to love about Tatsujin - the visual
 - **Training mode:** Start at any stage, checkpoint or boss with any weapon and power level. Useful for practicing the original game as well.
 - **Music player:** Listen to single tracks, or the soundtrack the whole way through. 
 - **Pause menu:** Access options in game. Restart the level, return to title. Countdown upon returning to game.
-- **Real time rank display:** Observe where the game ramps up in difficulty. MD and Arcade only. PC Engine sets rank statically per level. 
+- **Real time rank display:** Observe where the game ramps up in difficulty. MD and Arcade only. PC Engine sets rank statically per level.
+- **Set RULES: ORIGINAL** in Options to turn every Ajax Rev. gameplay change off and go back to original mode. 
 - **A handful of other gameplay tweaks and balances** 
 
 Mega Drive Exclusive Features:
@@ -25,8 +26,6 @@ Mega Drive Exclusive Features:
 
 PC Engine Exclusive Features:
 - **Improved audio mix:** The soundtrack was hilariously and painfully broken in the PC Engine version of Tatsujin. In practice, the sound effects and music battle for airtime on the audio channels, with sound effects often winning. If you'll allow me to say so, it's unpleasant and obnoxious. I dare you to use green in this version at all. The music takes priority in Ajax Rev. 
-
-Set **RULES: ORIGINAL** in Options to turn every Ajax Rev. gameplay change off and go back to original MD mode.
 
 <details>
 
