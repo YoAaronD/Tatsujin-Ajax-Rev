@@ -18,7 +18,7 @@ The conventions are familiar for shooting games of the era: Your ship starts out
 
 **Tatsujin Ajax Rev.** keeps everything there is to love about Tatsujin - the visuals, stages, enemies, bosses, and incredible music - but mixes in some modern shooting game conventions to make it just a touch more accessible. All while keeping an eye on maintaining a substantial challenge. The following features were implemented with these objectives in mind:
 
-- **Focus and rapid shot:** Hold A/I for a more powerful(?) shot that slows the ship for threading bullets, or C/III for full movement speed rapid fire. 
+- **Focus and rapid shot:** Hold A/III for a more powerful(?) shot that slows the ship for threading bullets, or C/I for full movement speed rapid fire. 
 - **Pick your speed:** Choose one of the original five ship speeds in Options. 
 - **Faster power-ups:** 3 P chips per level instead of 5. Every chip carrier drops something useful.
 - **A hitbox you can see:** Modernized hitbox with visual marker in your weapon's color.
