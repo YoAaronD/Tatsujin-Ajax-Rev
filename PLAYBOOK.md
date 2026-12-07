@@ -14,16 +14,16 @@ Tatsujin's `md/build_patch.py`, `md/NOTES.md` and `md/tools/` are the working re
   first. Always `git pull --rebase` before committing.
 - Release name: **Tatsujin Ajax Rev.** (that exact styling); the ruleset shows as **AJAX REV.** in menus.
 
-## Releases: one track per platform (playtester's pick, 2026-12-05)
-- Each platform has its own tag prefix and its own version numbers: `md-vX.Y`, `pce-vX.Y`, `arcade-vX.Y`.
-  Versions move independently; RULESET.md shows which features each platform has.
-- Title: `Tatsujin Ajax Rev. vX.Y (Mega Drive)` / `(PC Engine)` / `(Arcade)`. Attach only that platform's
-  files (MD: `tatsujin_ajax_rev.ips`; PCE: its patch; arcade: the MRA + MAME files).
-- Body: input CRC32 -> output CRC32, how to patch/install, what's new, "No ROM included".
-- Claude sessions cannot create GitHub releases: draft the tag, title and body; the playtester publishes.
-- GitHub shows only one "Latest" release for the whole repo, so the README's downloads table (the playtester
-  maintains it) is the front door: one row per platform, linking to that platform's newest release.
-- Patcher URLs stay stable: MD at the site root (`docs/index.html`, linked from md-v1.0), PCE at `/pce.html`.
+## Releases: one combined release for all versions (playtester's pick, 2026-12-06)
+- Replaces the per-platform tracks (md-v1.0, md-v1.1, pce-v1.0, arcade-v1.0 stay as history).
+- Whenever any version changes, publish ONE release "Tatsujin Ajax Rev." holding every platform's current files.
+  Each platform keeps its own version number in its file names: `Tatsujin_Ajax_Rev_MD_vX.Y.ips`,
+  `Tatsujin_Ajax_Rev_PCE_vX.Y.ips`, `Tatsujin_Ajax_Rev_Arcade_vX.Y.zip` (MRA + MAME files).
+- Notes: one section per platform with its version, input CRC32 -> output CRC32, how to install, what changed
+  (or "unchanged"), and "No ROM included".
+- Claude sessions cannot create GitHub releases: draft the tag, title, body and file list; the playtester
+  publishes. The combined release is GitHub's "Latest", so the README needs only one download link.
+- Patcher URLs stay stable: MD at the site root (`docs/index.html`), PCE at `/pce.html`.
 
 ## How the playtester works
 - Every build goes to his test folder on the PC (MD: `C:\Games\MD\Tatsujin Redux Test`): the release as
